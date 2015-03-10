@@ -2,7 +2,7 @@ Welcome to the IndianColor.Restaurant wiki!
 # What we have for the Restaurant owners?
 * State of the art website design.
 * Online table reservation.
-* Online menu order.
+* Online food order.
 * Secure payment system.
 * Log in system for restaurant owners as well as customers.
 * Advanced administrative page for restaurant owner.
