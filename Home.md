@@ -19,4 +19,9 @@ Welcome to the IndianColor.Restaurant wiki!
 * Twitter-Bootstrap JavaScript and CSS framework.
 * Entity Framework.
 * ASP.Net MVC with RAZOR view engine.
+
 # Setup procedure
+Under construction...
+
+# Snapshots
+![Administrative page]([url=http://postimg.org/image/4x46duatr/][img]http://s11.postimg.org/4x46duatr/admin_Page.jpg[/img][/url])
