@@ -24,4 +24,17 @@ Welcome to the IndianColor.Restaurant wiki!
 Under construction...
 
 # Snapshots
-![Administrative page]([url=http://postimg.org/image/4x46duatr/][img]http://s11.postimg.org/4x46duatr/admin_Page.jpg[/img][/url])
+### Home page
+![Home page](http://s11.postimg.org/rd0e184sv/home_page.jpg)
+
+### Administrative page
+![Administrative page](http://s11.postimg.org/4x46duatr/admin_Page.jpg)
+
+### Contact page
+![Contact page](http://s11.postimg.org/c30iu19an/contact_page.jpg)
+
+### Food menu page
+![Food menu page](http://s11.postimg.org/trno7wvnz/full_Menu.jpg)
+
+### Log in page
+![Log in page](http://s11.postimg.org/pfz2iwor3/login_PAGE.jpg)
